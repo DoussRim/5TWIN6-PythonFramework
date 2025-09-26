@@ -19,3 +19,6 @@ class Person(AbstractUser):
     email=models.EmailField(unique=True,validators=[Verif_email])
     def __str__(self):
         return f"L'email de la pesronne est : {self.email}"
+    class Meta:
+        # verbose_name="Personne"
+        verbose_name_plural="Personne"

@@ -13,7 +13,7 @@ class Event(models.Model):
     state=models.BooleanField('Etat',default=False)
     nbe_participant=models.IntegerField('Numbre of Participant',default=0)
     evt_date=models.DateField('Event Date')
-    creation_date=models.DateTimeField(auto_now_add=True)
+    creation_date=models.DateTimeField('Date Creation',auto_now_add=True)
     updated_date=models.DateTimeField(auto_now=True)
     organizer=models.ForeignKey(
         Person,
