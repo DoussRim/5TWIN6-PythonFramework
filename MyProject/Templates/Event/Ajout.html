@@ -1,0 +1,9 @@
+{%extends 'base.html'%}
+{%block body%}
+<form method="POST" class="form-group"> {% csrf_token %}
+    <div class="form-control" >
+    {{form.as_p}}
+    </div>
+    <input type="submit" value="Ajout" class="btn btn-primary">
+</form>
+{%endblock%}

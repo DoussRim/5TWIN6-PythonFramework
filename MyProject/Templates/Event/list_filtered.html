@@ -1,0 +1,16 @@
+<h1>List of status False of event = {{nbe}}</h1>
+
+{% for l in ll%}
+    <ul>
+        <li><b>Title:</b> {{l.title}}</li>
+        <li><b>Description:</b> {{l.description}}</li>
+        <li><b>Category:</b> {{l.category}}</li>
+        <li><b>State:</b> {{l.state}}</li>
+        <li><b>Date:</b> {{l.evt_date}}</li>
+        <li><b>Participant:</b> {{l.nbe_participant}}</li>
+        <li><a href="">Details</a>||
+            <a href="">Update</a>||
+            <a href="">Delete</a>
+        </li>
+    </ul>
+{% endfor %}

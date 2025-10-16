@@ -118,10 +118,14 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/4.2/howto/static-files/
 
 STATIC_URL = 'static/'
-
+STATICFILES_DIR="static",
+MEDIA_ROOT=BASE_DIR/ 'images'
+MEDIA_URL='/images/'
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 AUTH_USER_MODEL="Person.Person"
 LOGIN_REDIRECT_URL="hello"
+LOGOUT_REDIRECT_URL="hello"
+LOGIN_URL='Login'

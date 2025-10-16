@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{%block body%}
+<h1>List of event</h1>
+<a href="{% url 'filtered'%}">Filter List</a>
+{% for l in ll%}
+    <ul>
+        <li><b>Title:</b> {{l.title}}</li>
+        <li><b>Description:</b> {{l.description}}</li>
+        <li><b>Category:</b> {{l.category}}</li>
+        <li><b>State:</b> {{l.state}}</li>
+        <li><b>Date:</b> {{l.evt_date}}</li>
+        <li><b>Participant:</b> {{l.nbe_participant}}</li>
+        <li><b>Image</b><img src="{{l.image.url}}">
+        <li><a href="{% url 'Det' l.id %}" class="btn btn-primary">Details</a>
+            <a href="{% url 'MAJ' l.id %}" class="btn btn-warning">Update</a>
+            <a href="{% url 'Del' l.id %}" class="btn btn-danger">Delete</a>
+            <a href="{% url 'Part' l.id %}" class="btn btn-outline-info">Participer</a>
+            <a href="{% url 'Cance' l.id %}" class="btn btn-outline-info">Cancel</a>
+        </li>
+    </ul>
+{% endfor %}
+{%endblock%}

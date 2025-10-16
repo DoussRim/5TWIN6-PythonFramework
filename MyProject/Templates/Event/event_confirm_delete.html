@@ -1,0 +1,9 @@
+{%extends 'base.html'%}
+{%block body%}
+<form method="POST" class="mt-5">
+    {%csrf_token%}
+    <p>Are your sur you want to delete "{{object.title}}"</p>
+    <input type="submit" value="Confirm" class="btn btn-danger">
+    <a href="{% url "Aff" %}" class="btn btn-light">Cancel</a>
+</form>
+{%endblock%}
